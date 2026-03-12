@@ -16,7 +16,7 @@ const MONGO_URI = process.env.MONGO_URI;
 app.use(cors({
   origin: [
     "http://localhost:5173",
-    "https://studentmanagementsystem-frontend-x9ru.onrender.com"
+    "https://studentmanagementsystem-3o6b.onrender.com"
   ],
   methods: ["GET","POST","PUT","DELETE","OPTIONS"],
   allowedHeaders: ["Content-Type","Authorization"],
