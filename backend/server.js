@@ -18,7 +18,8 @@ app.use(cors({
     "http://localhost:5173",
     "https://studentmanagementsystem-frontend-x9ru.onrender.com"
   ],
-  methods: ["GET","POST","PUT","DELETE"],
+  methods: ["GET","POST","PUT","DELETE","OPTIONS"],
+  allowedHeaders: ["Content-Type","Authorization"],
   credentials: true
 }));
 
