@@ -75,7 +75,7 @@ const ForgotPassword = () => {
               Remember password?{" "}
               <span
                 className="text-purple-400 hover:underline cursor-pointer"
-                onClick={() => navigate("/login")}
+                onClick={() => navigate("/")}
               >
                 Login
               </span>
